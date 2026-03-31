@@ -1,0 +1,76 @@
+Visual Studio Temporary & User Files
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.futdcache.v2
+DocumentLayout.json
+DocumentLayout.backup.json
+*.jsoncache
+*.cache
+*.db
+*.VC.db
+*.opendb
+
+Build & Output
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Ww][Ii][Nn]32/
+[Bb]in/
+[Oo]bj/
+bld/
+artifacts/
+publish/
+csx/
+
+NET & NuGet
+project.lock.json
+project.fragment.lock.json
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+.fake/
+.paket/
+
+Logs, Tests, Temp
+*.log
+*.binlog
+[Ll]og/
+[Ll]ogs/
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.tmp
+*.tmp_proj
+*.bak
+*.swp
+*~
+~$*
+
+Other
+ipch/
+__pycache__/
+node_modules/
+.sass-cache/
+Generated_Code/
+_UpgradeReport_Files/
+Backup*/
+UpgradeLog*.XML
+UpgradeLog*.htm
+
+.NET 8 / HTTP Client
+*.http
+http-client.env.json
+*.hot-reload.json
+
+OS Specific
+.DS_Store
+Thumbs.db
